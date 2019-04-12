@@ -2,7 +2,7 @@
 
 ### Getting started
 
-For localhost development and testing the best place to start is to install [XAMPP](https://www.apachefriends.org/) for your respective platform.
+For localhost development and testing the best place to start is to install [XAMPP](https://www.apachefriends.org/) for your respective platform. You will also need [Node.js](https://nodejs.org/).
 
 Then set up a new SQL database and a user for it with the appropriate permissions. Then install vanilla configured to use the database and the corresponding user.
 
