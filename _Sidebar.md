@@ -1,2 +1,2 @@
-[Getting Started](#getting-started)
-[Additional Resources](#additional-resources)
+* [Getting Started](#getting-started)
+* [Additional Resources](#additional-resources)
