@@ -17,5 +17,5 @@ Finally in your web browser navigate to the localhosted forums dashboard in your
 * and obviously it is built upon [Bootstrap](https://getbootstrap.com/).
 * [Vanilla](https://docs.vanillaforums.com/developer/) makes use of [Smarty](https://www.smarty.net/documentation) as it's template engine.
     * There is an [extension](https://marketplace.visualstudio.com/items?itemName=imperez.smarty) for [Visual Studio Code](https://code.visualstudio.com/).
-* You can find the code used for the [Discord embed here](https://gist.github.com/TwistedTwigleg/697892da0dfab96da88cf0519fce281f).
 * We have a [separate repository for Vanilla plugins here](/TwistedTwigleg/godot-forums-vanilla-plugins).
+    * You can find the code used for the Discord embed [here](https://gist.github.com/TwistedTwigleg/697892da0dfab96da88cf0519fce281f). <sup>This is meant to be used in a custom pocket.</sup>
