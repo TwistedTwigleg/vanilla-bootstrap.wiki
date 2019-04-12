@@ -8,7 +8,7 @@ Then set up a new SQL database and a user for it with the appropriate permission
 
 Remember to make sure the Stub Content plugin is activated(it's bundled with vanilla) so you have some starting content on your localhost forum. At this point is also a good time to get the customized plugins from [their repository](/TwistedTwigleg/godot-forums-vanilla-plugins). With that out of the way, git-clone this project/repository into a folder named `bootstrap` placed within the vanilla installations themes folder.
 
-Follow the theme build/install instructions found in the [README](/TwistedTwigleg/vanilla-bootstrap/blob/master/README.md).
+Follow the theme build/install instructions found in the [README](/TwistedTwigleg/vanilla-bootstrap/blob/master/README.md#development).
 
 Finally in your web browser navigate to the localhosted forums dashboard in your browser and under `settings`>`Themes` enable the bootstrap theme.
 
