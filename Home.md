@@ -13,7 +13,7 @@ Follow the theme install & build instructions found in the [README](/TwistedTwig
 Finally in your web browser navigate to the localhosted forums dashboard in your browser and under `settings`>`Themes` enable the bootstrap theme.
 
 ### Additional Resources
-* The theme uses [LESS](http://lesscss.org/usage/) for preprocessing.
+* The theme uses [LESS](http://lesscss.org/usage/) for preprocessing
 * and obviously it is built upon [Bootstrap](https://getbootstrap.com/).
 * [Vanilla](https://docs.vanillaforums.com/developer/) is built upon their own [Garden Framework](https://github.com/vanilla/garden)
     * and makes use of [Smarty](https://www.smarty.net/documentation) as it's template engine.
