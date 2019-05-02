@@ -8,7 +8,9 @@ After installing XAMPP navigate to the phpMyAdmin page, you should find it by en
 
 Create a folder for the vanilla forum within the htdocs folder of your XAMPP install. Now [download vanilla](https://github.com/vanilla/vanilla/releases) and copy the contents of `vanilla-version.number.here` archive/folder into that folder. Then install vanilla by navigating to `localhost/folder-you-created/` within your web browser and configure it to use the database and the corresponding user you created in phpMyAdmin.
 
-> _Remember to make sure the Stub Content plugin is activated(it's bundled with vanilla) so you have some starting content on your localhost forum. You can see the plugins states by navigate to the localhosted forums dashboard at `localhost/your-vanilla-install/dashboard/settings/home` in your browser and under `settings`>`Plugins` enable it if necessary. It should be on by default though. At this point is also a good time to get the customized plugins from [their repository](/TwistedTwigleg/godot-forums-vanilla-plugins) and install them into the vanilla installations plugins folder. Again in your web browser navigate to the dashboard in your browser if you aren't there already and under `settings`>`Plugins` enable the respective plugins._
+> _Remember to make sure the Stub Content plugin is activated(it's bundled with vanilla) so you have some starting content on your localhost forum. You can see the plugins states by navigate to the localhosted forums dashboard at `localhost/your-vanilla-install/dashboard/settings/home` in your browser and under `settings`>`Plugins` enable it if necessary. It should be on by default though._
+
+> _At this point is also a good time to get the customized plugins from [their repository](/TwistedTwigleg/godot-forums-vanilla-plugins) and install them into the vanilla installations plugins folder. Again in your web browser navigate to the dashboard in your browser if you aren't there already and under `settings`>`Plugins` enable the respective plugins._
 
 With that out of the way, git-clone this project/repository into a folder named `bootstrap` placed within the vanilla installations themes folder.
 
